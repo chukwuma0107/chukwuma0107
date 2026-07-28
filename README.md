@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Chukwuma
 
-<!--
-**chukwuma0107/chukwuma0107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Product Designer with over four years of experience designing web and mobile products from discovery through delivery.
 
-Here are some ideas to get you started:
+I enjoy translating customer insight, business goals and technical constraints into intuitive digital experiences through research, interaction design and collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Expertise
+
+- Product Design
+- Product Discovery
+- User Research
+- Interaction Design
+- Information Architecture
+- Design Systems
+- Accessibility (WCAG 2.2 AA)
+
+## Tools
+
+- Figma
+- FigJam
+- Miro
+- ChatGPT
+- Google Gemini
+
+## Portfolio
+
+Portfolio: Coming soon
+
+LinkedIn: Coming soon
