@@ -1,10 +1,10 @@
-# Hi, I'm Chukwuma
+# Hi, I'm Chukwuma 👋
 
 I'm a Product Designer with over four years of experience designing web and mobile products from discovery through delivery.
 
 I enjoy translating customer insight, business goals and technical constraints into intuitive digital experiences through research, interaction design and collaboration.
 
-## Areas of Expertise
+## What I DO
 
 - Product Design
 - Product Discovery
@@ -21,9 +21,3 @@ I enjoy translating customer insight, business goals and technical constraints i
 - Miro
 - ChatGPT
 - Google Gemini
-
-## Portfolio
-
-Portfolio: Coming soon
-
-LinkedIn: Coming soon
